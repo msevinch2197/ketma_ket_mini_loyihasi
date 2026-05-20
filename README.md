@@ -1,0 +1,1 @@
+# ketma_ket_mini_loyihasi
